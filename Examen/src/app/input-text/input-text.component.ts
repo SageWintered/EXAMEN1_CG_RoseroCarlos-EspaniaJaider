@@ -1,13 +1,14 @@
 import { Component } from '@angular/core';
 import { InputTextModule } from 'primeng/inputtext';
 import { FormsModule } from '@angular/forms';
+import { FloatLabel } from 'primeng/floatlabel';
 
 @Component({
-    selector: 'input-text-basic-demo',
+    selector: 'input-text-floatlabel-demo',
     templateUrl: './input-text.component.html',
     standalone: true,
-    imports: [FormsModule, InputTextModule]
+    imports: [FormsModule, InputTextModule, FloatLabel]
 })
-export class InputTextBasicDemo {
-    value: string = "";
+export class InputTextFloatlabelDemo {
+    value1: string | undefined;
 }

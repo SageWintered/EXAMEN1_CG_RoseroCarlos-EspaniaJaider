@@ -14,47 +14,33 @@ export class MenubarBasicDemo implements OnInit {
     ngOnInit() {
         this.items = [
             {
-                label: 'Home',
+                label: 'Inicio',
                 icon: 'pi pi-home'
             },
             {
-                label: 'Features',
+                label: 'Carácteristicas',
                 icon: 'pi pi-star'
             },
             {
-                label: 'Projects',
+                label: 'Proyectos',
                 icon: 'pi pi-search',
                 items: [
                     {
-                        label: 'Components',
+                        label: 'Desarrollo de Software a la Medida',
                         icon: 'pi pi-bolt'
                     },
                     {
-                        label: 'Blocks',
+                        label: 'Desarrollo Móvil',
                         icon: 'pi pi-server'
                     },
                     {
-                        label: 'UI Kit',
+                        label: 'Soporte a aplicaciones',
                         icon: 'pi pi-pencil'
-                    },
-                    {
-                        label: 'Templates',
-                        icon: 'pi pi-palette',
-                        items: [
-                            {
-                                label: 'Apollo',
-                                icon: 'pi pi-palette'
-                            },
-                            {
-                                label: 'Ultima',
-                                icon: 'pi pi-palette'
-                            }
-                        ]
                     }
                 ]
             },
             {
-                label: 'Contact',
+                label: 'Contacto',
                 icon: 'pi pi-envelope'
             }
         ]

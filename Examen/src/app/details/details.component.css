@@ -1,0 +1,13 @@
+#header{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+#search{
+    display: flex;
+    margin-top: 40px;
+}
+#center{
+    margin-left: 40%;
+    margin-top: 400px;
+}

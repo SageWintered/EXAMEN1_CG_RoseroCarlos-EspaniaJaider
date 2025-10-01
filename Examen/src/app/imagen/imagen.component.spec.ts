@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { InputTextComponent } from './input-text.component';
+import { ImagenComponent } from './imagen.component';
 
-describe('InputTextComponent', () => {
-  let component: InputTextComponent;
-  let fixture: ComponentFixture<InputTextComponent>;
+describe('ImagenComponent', () => {
+  let component: ImagenComponent;
+  let fixture: ComponentFixture<ImagenComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [InputTextComponent]
+      imports: [ImagenComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(InputTextComponent);
+    fixture = TestBed.createComponent(ImagenComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
